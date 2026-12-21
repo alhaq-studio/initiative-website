@@ -4,7 +4,7 @@
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=flat-square&logo=github)](https://github.com/sponsors/habibmukhlis)
 [![Patreon](https://img.shields.io/badge/Patreon-alhaq-FF424D?style=flat-square&logo=patreon)](https://patreon.com/alhaq)
 
-This is the official website for Al-Haq Initiative (alhaq.uk/initiative).
+This repository contains the Al-Haq Initiative mission site being brought under https://alhaq.uk, with /initiative as the planned live path.
 
 ## Features
 
