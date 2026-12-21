@@ -59,7 +59,7 @@ description: Workspace context and coding standards for the Al-Haq Initiative we
 ### Firebase
 - All changes to `firebase.json` must preserve the security headers block.
 - CSP `frame-src` must only allow `https://alhaq-hf-alhaq-website-chatbot.hf.space`.
-- Redirects in `firebase.json` handle legacy URL patterns (e.g., /deensheild → amnshield.com).
+- Redirects in `firebase.json` handle legacy URL patterns (e.g., /deensheild → amnishield.com).
 
 ### Git
 - Commit messages follow conventional commits: `feat:`, `fix:`, `chore:`, `security:`, `docs:`.
