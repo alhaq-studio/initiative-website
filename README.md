@@ -32,7 +32,7 @@ This is the official website for Al-Haq Initiative (alhaq.uk/initiative).
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/HabibGHub/alhaq-website.git
+   git clone https://github.com/alhaq-studio/initiative-website.git
    ```
 2. Open the project folder in your code editor.
 3. Use a local server (e.g., Live Server extension for VS Code) to preview changes.
